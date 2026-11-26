@@ -1,10 +1,10 @@
 # Lab Equipment Booking System
 
 ## Introduction
-[Write a short introduction about your project.]
+  Simple  intrduction of html and javaa . 
 
 ## Purpose
-[Explain why this system is needed.]
+  Gid hub code uploading .
 
 ## Main Features
 - [Feature 1]
@@ -12,4 +12,4 @@
 - [Feature 3]
 
 ## Project Scope
-[Explain what this project will manage.]
+No scope regarding this repository 
