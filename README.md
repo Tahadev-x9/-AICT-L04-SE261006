@@ -6,10 +6,10 @@
 ## Purpose
   Gid hub code uploading .
 
-## Main Features
-- [Feature 1]
-- [Feature 2]
-- [Feature 3]
+## Main Feature: 
+  feature 1 
+  feature 2 
+  feature 3 
 
 ## Project Scope
 No scope regarding this repository 
