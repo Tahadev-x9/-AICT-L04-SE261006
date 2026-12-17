@@ -7,9 +7,9 @@
   Gid hub code uploading .
 
 ## Main Feature: 
-  feature 1 
-  feature 2 
-  feature 3 
+  feature 1 better quality time
+  feature 2 late work
+  feature 3 uploading time
 
 ## Project Scope
 No scope regarding this repository 
